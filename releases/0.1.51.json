@@ -1,0 +1,11 @@
+{
+  "formatVersion": 1,
+  "version": "0.1.51",
+  "schema": 17,
+  "minimumClientVersion": "0.1.35",
+  "notes": "",
+  "envelope": {
+    "payload": "eyJ2ZXJzaW9uIjoiMC4xLjUxIiwibWluaW11bUNsaWVudFZlcnNpb24iOiIwLjEuMzUiLCJzY2hlbWFWZXJzaW9uIjoxNywibWlncmF0aW9uIjoibm9uZSIsImJhY2t1cFJlcXVpcmVkIjp0cnVlLCJjb21wb25lbnRzIjpbeyJuYW1lIjoiYXBpIiwiaW1hZ2UiOiJnaGNyLmlvL3Bld29ycy93ZWJzaG9wLWFwaUBzaGEyNTY6Y2YyMmFjNjZhMTMyMmFkMGQwNjhmMWYwNTI2YTBlMzJhZDA4MzE4YmYwOWUyZjU3Y2ZkN2I3OGU0ZTkxZjJhNSJ9LHsibmFtZSI6IndvcmtlciIsImltYWdlIjoiZ2hjci5pby9wZXdvcnMvd2Vic2hvcC13b3JrZXJAc2hhMjU2OjljMzM4YmVmMjQ2YzU0MDc2OTcxOTgxODJiNTk1ZmIzZWU2N2U2MDI2N2U0NzQzOTc3ZWFlZTJjN2UzZjc2NDkifSx7Im5hbWUiOiJzaG9wIiwiaW1hZ2UiOiJnaGNyLmlvL3Bld29ycy93ZWJzaG9wLXNob3BAc2hhMjU2OjQyNzYyNGUyZGUyOGI1ZTcyMzM2N2EwM2Y4MjViNjk5MDdjMWY3N2ZiYjIyYmMwZWYyNWQzZGM3NDkzMWQ0ZTMifSx7Im5hbWUiOiJhZG1pbiIsImltYWdlIjoiZ2hjci5pby9wZXdvcnMvd2Vic2hvcC1hZG1pbkBzaGEyNTY6YjkzZDEzZGFmYjhkNDczMmMzNzcxYTIxNzYzNDNmYjUyN2FjMzU5YmNlYjdkZjI1N2NiYzcxMTIxOTA3M2VkZCJ9XX0=",
+    "signature": "MEUCIAFWN76CpboR0a28ov61ytKl13fCLzKX6vKPdXzefonkAiEAtG93X/PVoZpKY1+JtxCyGVGJl9cUAtVguoEHy8X0/pc="
+  }
+}
