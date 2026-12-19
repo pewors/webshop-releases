@@ -1,0 +1,11 @@
+{
+  "formatVersion": 1,
+  "version": "0.1.54",
+  "schema": 17,
+  "minimumClientVersion": "0.1.35",
+  "notes": "",
+  "envelope": {
+    "payload": "eyJ2ZXJzaW9uIjoiMC4xLjU0IiwibWluaW11bUNsaWVudFZlcnNpb24iOiIwLjEuMzUiLCJzY2hlbWFWZXJzaW9uIjoxNywibWlncmF0aW9uIjoibm9uZSIsImJhY2t1cFJlcXVpcmVkIjp0cnVlLCJjb21wb25lbnRzIjpbeyJuYW1lIjoiYXBpIiwiaW1hZ2UiOiJnaGNyLmlvL3Bld29ycy93ZWJzaG9wLWFwaUBzaGEyNTY6NDk0ZDVjNWJiNTAxNTA5NjhhYjZlNTFlZDJmMmQ5NzY3ZjBjOGU3NjUwM2U1ZWRjOWUxZDVmYTI0ZWQ4ZmI0MiJ9LHsibmFtZSI6IndvcmtlciIsImltYWdlIjoiZ2hjci5pby9wZXdvcnMvd2Vic2hvcC13b3JrZXJAc2hhMjU2OjU2YzcxNGJkNGJhOTVlYTFjNWEzNWQyN2YzNGQxNGNiYWZkNTJkZWE1OGQzNWE3NjYwNWZhYmRmMWRlMTI4MGQifSx7Im5hbWUiOiJzaG9wIiwiaW1hZ2UiOiJnaGNyLmlvL3Bld29ycy93ZWJzaG9wLXNob3BAc2hhMjU2OmQ0ZTI4NmYxYTg4MWUxNWUxNWZhYWQxMWM0NWZmZTdmMmEyOTViNzFiMWFhOWU1OGVhZTYwYjhlMzdjZjBmZDYifSx7Im5hbWUiOiJhZG1pbiIsImltYWdlIjoiZ2hjci5pby9wZXdvcnMvd2Vic2hvcC1hZG1pbkBzaGEyNTY6ZGM3NTQ1NDU3NWQ3ODc3MjVmNjdhZGJiMTM4ODU3YjQxNzA3YWZhYzZjYjU4MmM1ZTk0NWQ2M2JhMmY2YThlMCJ9XX0=",
+    "signature": "MEQCIFg61+ERWb2YqFscm9PRyeaeVfS9jTBoEXudAW2Qfvb4AiA1WbNzwKop5hgMACBLsNquuRjYx6/SoigF8MEkyw66ow=="
+  }
+}
